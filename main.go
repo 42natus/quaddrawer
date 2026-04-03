@@ -6,13 +6,14 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/42natus/quad-drawer/check"
 	"github.com/42natus/quad-drawer/draw"
 )
 
 func main() {
 	// help text
 	const usage = "Usage: go run . quad{A..E} <width> <height>"
-	if len(os.Args) == 1 || os.Args[1] == "help" {
+	if len(os.Args) == 1 || os.Args[1] == "-h" || os.Args[1] == "--help" {
 		fmt.Printf("%s\n\nEx.:\n$ go run . quadA 7 3\no-----o\n|     |\no-----o\n", usage)
 		return
 	}
@@ -48,4 +49,6 @@ func main() {
 	default:
 		fmt.Printf("Error: Invalid quad function\n\n%s\n", usage)
 	}
+
+	check.Valid()
 }
