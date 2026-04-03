@@ -48,6 +48,7 @@ func main() {
 		draw.QuadE(width, height)
 	default:
 		fmt.Printf("Error: Invalid quad function\n\n%s\n", usage)
+		return
 	}
 
 	check.Valid()
