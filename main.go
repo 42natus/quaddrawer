@@ -6,7 +6,6 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/42natus/quad-drawer/check"
 	"github.com/42natus/quad-drawer/draw"
 )
 
@@ -50,6 +49,4 @@ func main() {
 		fmt.Printf("Error: Invalid quad function\n\n%s\n", usage)
 		return
 	}
-
-	check.Valid()
 }
